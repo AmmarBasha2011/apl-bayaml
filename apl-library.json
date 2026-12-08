@@ -1,0 +1,20 @@
+{
+  "name": "bayaml",
+  "package": "bayaml",
+  "version": "1.0.0",
+  "title": "مكتبة bayaml — مكتبة bayaml للغة APL للغة APL",
+  "description": "مكتبة bayaml للغة APL. كلمات عربية للغة APL تلف حزمة bayaml.",
+  "entry": "bayaml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bayaml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bayaml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bayaml"
+}
